@@ -1,0 +1,47 @@
+name: Report a bug
+description: Something is broken or does not do what the docs say.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Do not paste passwords, API keys, tokens, client data or personal data. Replace real values with made-up ones.
+        For a security problem, do not use this form. Use the repo's **Security** tab instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell us what you saw and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      description: List the steps from the start.
+      placeholder: "1. Open the app 2. Click Save 3. See the error"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Version and setup
+      description: The version or commit, your system and the browser or tool you use.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error text
+      description: Read it through first. Logs often hold keys and file paths.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed all secrets, client data and personal data.
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: See all the AI crew agents
+    url: https://github.com/bhaweshtibrewal/xtarvrse-skills#the-crew
+    about: Check whether an agent for your job already exists.
+  - name: Get help
+    url: https://github.com/bhaweshtibrewal/.github/blob/main/SUPPORT.md
+    about: Where to ask a question and what to include.

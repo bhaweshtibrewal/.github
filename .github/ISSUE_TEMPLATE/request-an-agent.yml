@@ -1,0 +1,49 @@
+name: Request an agent
+description: Ask for a new AI crew agent for a job that has none yet.
+title: "Request: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Do not paste passwords, API keys, tokens, client data or personal data. Replace real values with made-up ones.
+  - type: input
+    id: job
+    attributes:
+      label: What job should it do?
+      placeholder: "Turns meeting notes into a task list"
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who needs it and when?
+    validations:
+      required: true
+  - type: textarea
+    id: good
+    attributes:
+      label: What does a good result look like?
+      description: Describe what the agent should hand back. Use a made-up example.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What should it never do?
+    validations:
+      required: false
+  - type: input
+    id: closest
+    attributes:
+      label: Which existing agent comes closest?
+      description: See the full list at https://github.com/bhaweshtibrewal/xtarvrse-skills#the-crew
+    validations:
+      required: false
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed all secrets, client data and personal data.
+          required: true

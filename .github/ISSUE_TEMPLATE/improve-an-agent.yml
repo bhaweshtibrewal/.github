@@ -1,0 +1,50 @@
+name: Improve an agent
+description: For AI crew agents only. Suggest a better way for an agent to do its job.
+title: "Improve: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Do not paste passwords, API keys, tokens, client data or personal data. Replace real values with made-up ones.
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent?
+      placeholder: "UX Writer Agent"
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What does it do now?
+      description: Describe the weak or wrong result. Use a made-up example.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What should it do instead?
+      description: Keep it general, so it helps everyone who uses the agent.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How do you know it works better?
+      description: A test you ran, a source or your own experience.
+    validations:
+      required: false
+  - type: input
+    id: tool
+    attributes:
+      label: Which AI tool and model did you use?
+    validations:
+      required: false
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed all secrets, client data and personal data.
+          required: true
