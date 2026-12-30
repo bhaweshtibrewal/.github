@@ -37,7 +37,7 @@ body:
     id: closest
     attributes:
       label: Which existing agent comes closest?
-      description: See the full list at https://github.com/bhaweshtibrewal/xtarvrse-skills#the-crew
+      description: See the full list at https://github.com/bhaweshtibrewal/ai-agents#the-crew
     validations:
       required: false
   - type: checkboxes

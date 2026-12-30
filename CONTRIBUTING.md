@@ -17,7 +17,7 @@ Replace real values with made-up ones. Report security problems in private: see 
 
 ## Improve an AI crew agent
 
-This part is only for the agents in [the AI crew](https://github.com/bhaweshtibrewal/xtarvrse-skills). Pick one way:
+This part is only for the agents in [the AI crew](https://github.com/bhaweshtibrewal/ai-agents). Pick one way:
 
 1. **From your AI tool.** Connect the [crew MCP server](https://github.com/bhaweshtibrewal/bhaweshtibrewal-crew) and
    ask your AI tool to use `suggest_improvement`. It shows you the exact text first. Nothing is sent until you

@@ -13,6 +13,6 @@ version wins.
 | [Issue forms](.github/ISSUE_TEMPLATE) | Report a bug, improve an agent or request an agent |
 | [Pull request template](pull_request_template.md) | What to include with a change |
 
-Looking for the AI agents? Start at [the AI crew](https://github.com/bhaweshtibrewal/xtarvrse-skills).
+Looking for the AI agents? Start at [the AI crew](https://github.com/bhaweshtibrewal/ai-agents).
 
 The files here are under the [Apache License 2.0](LICENSE). Each other repo has its own licence.
