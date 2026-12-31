@@ -1,8 +1,11 @@
 blank_issues_enabled: true
 contact_links:
-  - name: See all the AI crew agents
-    url: https://github.com/bhaweshtibrewal/ai-agents#the-crew
-    about: Check whether an agent for your job already exists.
-  - name: Get help
-    url: https://github.com/bhaweshtibrewal/.github/blob/main/SUPPORT.md
-    about: Where to ask a question and what to include.
+  - name: How to help, in one page
+    url: https://github.com/bhaweshtibrewal/ai-agents/blob/main/CONTRIBUTING.md
+    about: Where to report, where to suggest and how to fix something in the browser.
+  - name: Small things you could fix today
+    url: https://github.com/bhaweshtibrewal/ai-agents/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22
+    about: Open tasks for a first contribution, each with a hint.
+  - name: See all agents
+    url: https://bhaweshtibrewal.com/ai-agents/
+    about: Is there an agent for your job already?

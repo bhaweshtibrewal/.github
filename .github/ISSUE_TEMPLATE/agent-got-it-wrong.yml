@@ -1,0 +1,45 @@
+name: This agent got something wrong
+description: An AI agent gave a wrong, weak or useless answer. Three questions, two minutes.
+title: "Wrong: "
+labels: ["wrong-answer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. You need no technical words for this.
+        **Everybody can read this page.** Please leave out passwords, customer data and real names. Made-up ones are fine.
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent?
+      placeholder: "Contracts Manager Agent"
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask?
+      description: Your own words, as you typed them.
+      placeholder: "Read this contract and tell me what to change before I sign."
+    validations:
+      required: true
+  - type: textarea
+    id: came
+    attributes:
+      label: What came back?
+      description: The part that was wrong is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Where did you use it? (if you know)
+      placeholder: "Claude, ChatGPT, Gemini, Cursor"
+    validations:
+      required: false

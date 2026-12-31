@@ -10,4 +10,4 @@ For a security problem, follow the repo's security policy and report it in priva
 
 For anything that should not be public, email hello@bhaweshtibrewal.com.
 
-These are free projects. We help when we can and do not promise a response time.
+These are free projects made by one person and a crew of AI agents. Every issue gets an answer or a fix within 15 days.

@@ -1,47 +1,30 @@
-name: Report a bug
-description: Something is broken or does not do what the docs say.
-title: "Bug: "
+name: Something is broken
+description: An installation, a program, a page or a link does not work.
+title: "Broken: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        **This issue is public.** Do not paste passwords, API keys, tokens, client data or personal data. Replace real values with made-up ones.
-        For a security problem, do not use this form. Use the repo's **Security** tab instead.
+        Thank you. **Everybody can read this page.** Please leave out passwords, keys, customer data and real names.
+        A security problem goes to the **Security** tab of this repository, never in here.
   - type: textarea
     id: what
     attributes:
-      label: What happened?
-      description: Tell us what you saw and what you expected.
+      label: What did you do and what happened?
+      placeholder: "I ran npx skills add ... and got this message: ..."
     validations:
       required: true
   - type: textarea
-    id: steps
+    id: expected
     attributes:
-      label: How can we see it too?
-      description: List the steps from the start.
-      placeholder: "1. Open the app 2. Click Save 3. See the error"
+      label: What should have happened?
     validations:
       required: true
   - type: input
     id: where
     attributes:
-      label: Version and setup
-      description: The version or commit, your system and the browser or tool you use.
+      label: Your system and version (if you know)
+      placeholder: "Windows 11, Claude Code 3.1, agent version 0.9.0"
     validations:
       required: false
-  - type: textarea
-    id: logs
-    attributes:
-      label: Error text
-      description: Read it through first. Logs often hold keys and file paths.
-      render: text
-    validations:
-      required: false
-  - type: checkboxes
-    id: safe
-    attributes:
-      label: Before you send
-      options:
-        - label: I removed all secrets, client data and personal data.
-          required: true
